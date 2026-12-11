@@ -43,6 +43,7 @@
         <h2>Dashboard Overview</h2>
 
         <p>Here is a summary of your tasks.</p>
+        <p>These figures represent sample dashboard data.</p>
 
         <article>
             <h3>Total Tasks</h3>
@@ -132,6 +133,112 @@
         <button type="submit">Create Task</button>
 
     </form>
+
+</section>
+
+
+<!-- Task List -->
+<section id="my-tasks">
+
+    <h2>My Tasks</h2>
+
+    <p>View and manage your personal tasks.</p>
+
+    <table>
+
+        <thead>
+            <tr>
+                <th scope="col">Task Title</th>
+                <th scope="col">Description</th>
+                <th scope="col">Due Date</th>
+                <th scope="col">Priority</th>
+                <th scope="col">Category</th>
+                <th scope="col">Status</th>
+                <th scope="col">Completed</th>
+                <th scope="col">Actions</th>
+            </tr>
+        </thead>
+
+        <tbody>
+
+            <!-- Task 1 -->
+            <tr>
+                <td>Complete Software Engineering Assignment</td>
+                <td>Finish the HTML practical assignment.</td>
+                <td>2026-12-12</td>
+                <td>High</td>
+                <td>Education</td>
+                <td>In Progress</td>
+                <td><input type="checkbox" aria-label="Mark assignment as completed"></td>
+                <td>
+                    <button type="button">Edit</button>
+                    <button type="button">Delete</button>
+                </td>
+            </tr>
+
+            <!-- Task 2 -->
+            <tr>
+                <td>Read Lecture Notes</td>
+                <td>Review the latest university lecture.</td>
+                <td>2026-12-13</td>
+                <td>Medium</td>
+                <td>Education</td>
+                <td>Pending</td>
+                <td><input type="checkbox" aria-label="Mark lecture notes as completed"></td>
+                <td>
+                    <button type="button">Edit</button>
+                    <button type="button">Delete</button>
+                </td>
+            </tr>
+
+            <!-- Task 3 -->
+            <tr>
+                <td>Morning Exercise</td>
+                <td>Complete a 30-minute workout.</td>
+                <td>2026-12-12</td>
+                <td>Medium</td>
+                <td>Health</td>
+                <td>Completed</td>
+                <td><input type="checkbox" aria-label="Mark morning exercise as completed" checked></td>
+                <td>
+                    <button type="button">Edit</button>
+                    <button type="button">Delete</button>
+                </td>
+            </tr>
+
+            <!-- Task 4 -->
+            <tr>
+                <td>Organize Study Desk</td>
+                <td>Clean and arrange the study workspace.</td>
+                <td>2026-12-10</td>
+                <td>Low</td>
+                <td>Personal</td>
+                <td>Pending</td>
+                <td><input type="checkbox" aria-label="Mark study desk task as completed"></td>
+                <td>
+                    <button type="button">Edit</button>
+                    <button type="button">Delete</button>
+                </td>
+            </tr>
+
+            <!-- Task 5 -->
+            <tr>
+                <td>Prepare Project Documentation</td>
+                <td>Review and organize project requirements.</td>
+                <td>2026-12-15</td>
+                <td>High</td>
+                <td>Work</td>
+                <td>In Progress</td>
+                <td><input type="checkbox" aria-label="Mark project documentation as completed"></td>
+                <td>
+                    <button type="button">Edit</button>
+                    <button type="button">Delete</button>
+                </td>
+            </tr>
+
+        </tbody>
+
+    </table>
 
 </section>
 
