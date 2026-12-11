@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 
@@ -9,7 +10,7 @@
 
 <body>
 
-
+    <!-- Header and Navigation -->
     <header>
 
         <h1>FocusNest</h1>
@@ -25,6 +26,7 @@
             </ul>
         </nav>
 
+        <!-- User Profile -->
         <section>
             <h2>User Profile</h2>
             <p>Welcome, Rezan!</p>
@@ -34,286 +36,331 @@
     </header>
 
 
-<!-- Main Content -->
-<main>
+    <!-- Main Content -->
+    <main>
 
-    <!-- Dashboard Overview -->
-    <section id="dashboard">
+        <!-- Dashboard Overview -->
+        <section id="dashboard">
 
-        <h2>Dashboard Overview</h2>
+            <h2>Dashboard Overview</h2>
 
-        <p>Here is a summary of your tasks.</p>
-        <p>These figures represent sample dashboard data.</p>
+            <p>Here is a summary of your tasks.</p>
+            <p>These figures represent sample dashboard data.</p>
 
-        <article>
-            <h3>Total Tasks</h3>
-            <p>15</p>
-        </article>
+            <article>
+                <h3>Total Tasks</h3>
+                <p>15</p>
+            </article>
 
-        <article>
-            <h3>Completed Tasks</h3>
-            <p>7</p>
-        </article>
+            <article>
+                <h3>Completed Tasks</h3>
+                <p>7</p>
+            </article>
 
-        <article>
-            <h3>Pending Tasks</h3>
-            <p>5</p>
-        </article>
+            <article>
+                <h3>Pending Tasks</h3>
+                <p>5</p>
+            </article>
 
-        <article>
-            <h3>Overdue Tasks</h3>
-            <p>3</p>
-        </article>
+            <article>
+                <h3>Overdue Tasks</h3>
+                <p>3</p>
+            </article>
 
-    </section>
+        </section>
 
-<!-- Task Creation Form -->
-<section id="task-form">
 
-    <h2>Create a New Task</h2>
+        <!-- Task Creation Form -->
+        <section id="task-form">
 
-    <form action="#" method="post">
+            <h2>Create a New Task</h2>
 
-        <!-- Basic Information -->
-        <fieldset>
+            <form action="#" method="post">
 
-            <legend>Basic Information</legend>
+                <!-- Basic Information -->
+                <fieldset>
 
-            <label for="task-title">Task Title:</label>
-            <input type="text" id="task-title" name="task-title">
+                    <legend>Basic Information</legend>
 
-            <label for="description">Description:</label>
-            <textarea id="description" name="description" rows="4"></textarea>
+                    <label for="task-title">Task Title:</label>
+                    <input type="text" id="task-title" name="task-title">
 
-        </fieldset>
+                    <label for="description">Description:</label>
+                    <textarea id="description" name="description" rows="4"></textarea>
 
-        <!-- Scheduling -->
-        <fieldset>
+                </fieldset>
 
-            <legend>Scheduling</legend>
+                <!-- Scheduling -->
+                <fieldset>
 
-            <label for="due-date">Due Date:</label>
-            <input type="date" id="due-date" name="due-date">
+                    <legend>Scheduling</legend>
 
-            <input type="checkbox" id="reminder" name="reminder">
-            <label for="reminder">Enable Task Reminder</label>
-
-        </fieldset>
-
-        <!-- Task Classification -->
-        <fieldset>
-
-            <legend>Task Classification</legend>
-
-            <label for="priority">Priority:</label>
-            <select id="priority" name="priority">
-                <option value="low">Low</option>
-                <option value="medium">Medium</option>
-                <option value="high">High</option>
-            </select>
-
-            <label for="category">Category:</label>
-            <select id="category" name="category">
-                <option value="personal">Personal</option>
-                <option value="education">Education</option>
-                <option value="work">Work</option>
-                <option value="health">Health</option>
-                <option value="other">Other</option>
-            </select>
-
-            <label for="status">Status:</label>
-            <select id="status" name="status">
-                <option value="pending">Pending</option>
-                <option value="in-progress">In Progress</option>
-                <option value="completed">Completed</option>
-            </select>
-
-        </fieldset>
-
-        <button type="submit">Create Task</button>
-
-    </form>
-
-</section>
-
-
-<!-- Task List -->
-<section id="my-tasks">
-
-    <h2>My Tasks</h2>
-
-    <p>View and manage your personal tasks.</p>
-
-    <table>
-
-        <thead>
-            <tr>
-                <th scope="col">Task Title</th>
-                <th scope="col">Description</th>
-                <th scope="col">Due Date</th>
-                <th scope="col">Priority</th>
-                <th scope="col">Category</th>
-                <th scope="col">Status</th>
-                <th scope="col">Completed</th>
-                <th scope="col">Actions</th>
-            </tr>
-        </thead>
-
-        <tbody>
-
-            <!-- Task 1 -->
-            <tr>
-                <td>Complete Software Engineering Assignment</td>
-                <td>Finish the HTML practical assignment.</td>
-                <td>2026-12-12</td>
-                <td>High</td>
-                <td>Education</td>
-                <td>In Progress</td>
-                <td><input type="checkbox" aria-label="Mark assignment as completed"></td>
-                <td>
-                    <button type="button">Edit</button>
-                    <button type="button">Delete</button>
-                </td>
-            </tr>
-
-            <!-- Task 2 -->
-            <tr>
-                <td>Read Lecture Notes</td>
-                <td>Review the latest university lecture.</td>
-                <td>2026-12-13</td>
-                <td>Medium</td>
-                <td>Education</td>
-                <td>Pending</td>
-                <td><input type="checkbox" aria-label="Mark lecture notes as completed"></td>
-                <td>
-                    <button type="button">Edit</button>
-                    <button type="button">Delete</button>
-                </td>
-            </tr>
-
-            <!-- Task 3 -->
-            <tr>
-                <td>Morning Exercise</td>
-                <td>Complete a 30-minute workout.</td>
-                <td>2026-12-12</td>
-                <td>Medium</td>
-                <td>Health</td>
-                <td>Completed</td>
-                <td><input type="checkbox" aria-label="Mark morning exercise as completed" checked></td>
-                <td>
-                    <button type="button">Edit</button>
-                    <button type="button">Delete</button>
-                </td>
-            </tr>
-
-            <!-- Task 4 -->
-            <tr>
-                <td>Organize Study Desk</td>
-                <td>Clean and arrange the study workspace.</td>
-                <td>2026-12-10</td>
-                <td>Low</td>
-                <td>Personal</td>
-                <td>Pending</td>
-                <td><input type="checkbox" aria-label="Mark study desk task as completed"></td>
-                <td>
-                    <button type="button">Edit</button>
-                    <button type="button">Delete</button>
-                </td>
-            </tr>
-
-            <!-- Task 5 -->
-            <tr>
-                <td>Prepare Project Documentation</td>
-                <td>Review and organize project requirements.</td>
-                <td>2026-12-15</td>
-                <td>High</td>
-                <td>Work</td>
-                <td>In Progress</td>
-                <td><input type="checkbox" aria-label="Mark project documentation as completed"></td>
-                <td>
-                    <button type="button">Edit</button>
-                    <button type="button">Delete</button>
-                </td>
-            </tr>
-
-        </tbody>
-
-    </table>
-
-</section>
-
-
-<!-- Task Categories -->
-<section id="categories">
-
-    <h2>Task Categories</h2>
-
-    <p>Organize your activities into different categories.</p>
-
-    <article>
-        <h3>Personal</h3>
-        <p>Daily activities and personal responsibilities.</p>
-    </article>
-
-    <article>
-        <h3>Education</h3>
-        <p>Assignments, studying, and academic activities.</p>
-    </article>
-
-    <article>
-        <h3>Work</h3>
-        <p>Professional tasks and work-related activities.</p>
-    </article>
-
-    <article>
-        <h3>Health</h3>
-        <p>Exercise, fitness, and health-related activities.</p>
-    </article>
-
-    <article>
-        <h3>Other</h3>
-        <p>Activities that do not belong to the categories above.</p>
-    </article>
-
-</section>
-
-
-<!-- Search and Filtering -->
-<section id="search-filter">
-
-    <h2>Search and Filter Tasks</h2>
-
-    <form action="#" method="get">
-
-        <label for="search-task">Search by Task Name:</label>
-        <input type="search" id="search-task" name="search-task">
-
-        <label for="filter-category">Filter by Category:</label>
-        <select id="filter-category" name="category">
-            <option value="">All Categories</option>
-            <option value="personal">Personal</option>
-            <option value="education">Education</option>
-            <option value="work">Work</option>
-            <option value="health">Health</option>
-            <option value="other">Other</option>
-        </select>
-
-        <label for="filter-status">Filter by Status:</label>
-        <select id="filter-status" name="status">
-            <option value="">All Statuses</option>
-            <option value="pending">Pending</option>
-            <option value="in-progress">In Progress</option>
-            <option value="completed">Completed</option>
-        </select>
-
-        <button type="submit">Search Tasks</button>
-
-    </form>
-
-</section>
-
-
-</main>
+                    <label for="due-date">Due Date:</label>
+                    <input type="date" id="due-date" name="due-date">
+
+                    <input type="checkbox" id="reminder" name="reminder">
+                    <label for="reminder">Enable Task Reminder</label>
+
+                </fieldset>
+
+                <!-- Task Classification -->
+                <fieldset>
+
+                    <legend>Task Classification</legend>
+
+                    <label for="priority">Priority:</label>
+                    <select id="priority" name="priority">
+                        <option value="low">Low</option>
+                        <option value="medium">Medium</option>
+                        <option value="high">High</option>
+                    </select>
+
+                    <label for="category">Category:</label>
+                    <select id="category" name="category">
+                        <option value="personal">Personal</option>
+                        <option value="education">Education</option>
+                        <option value="work">Work</option>
+                        <option value="health">Health</option>
+                        <option value="other">Other</option>
+                    </select>
+
+                    <label for="status">Status:</label>
+                    <select id="status" name="status">
+                        <option value="pending">Pending</option>
+                        <option value="in-progress">In Progress</option>
+                        <option value="completed">Completed</option>
+                    </select>
+
+                </fieldset>
+
+                <button type="submit">Create Task</button>
+
+            </form>
+
+        </section>
+
+
+        <!-- Task List -->
+        <section id="my-tasks">
+
+            <h2>My Tasks</h2>
+
+            <p>View and manage your personal tasks.</p>
+
+            <table>
+
+                <caption>List of personal tasks and their details</caption>
+
+                <thead>
+                    <tr>
+                        <th scope="col">Task Title</th>
+                        <th scope="col">Description</th>
+                        <th scope="col">Due Date</th>
+                        <th scope="col">Priority</th>
+                        <th scope="col">Category</th>
+                        <th scope="col">Status</th>
+                        <th scope="col">Completed</th>
+                        <th scope="col">Actions</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+
+                    <!-- Task 1 -->
+                    <tr>
+                        <th scope="row">Complete Software Engineering Assignment</th>
+                        <td>Finish the HTML practical assignment.</td>
+                        <td>2026-12-12</td>
+                        <td>High</td>
+                        <td>Education</td>
+                        <td>In Progress</td>
+                        <td>
+                            <input type="checkbox" id="task-1-completed"
+                                name="task-1-completed">
+                            <label for="task-1-completed">Mark completed</label>
+                        </td>
+                        <td>
+                            <button type="button">Edit</button>
+                            <button type="button">Delete</button>
+                        </td>
+                    </tr>
+
+                    <!-- Task 2 -->
+                    <tr>
+                        <th scope="row">Read Lecture Notes</th>
+                        <td>Review the latest university lecture.</td>
+                        <td>2026-12-13</td>
+                        <td>Medium</td>
+                        <td>Education</td>
+                        <td>Pending</td>
+                        <td>
+                            <input type="checkbox" id="task-2-completed"
+                                name="task-2-completed">
+                            <label for="task-2-completed">Mark completed</label>
+                        </td>
+                        <td>
+                            <button type="button">Edit</button>
+                            <button type="button">Delete</button>
+                        </td>
+                    </tr>
+
+                    <!-- Task 3 -->
+                    <tr>
+                        <th scope="row">Morning Exercise</th>
+                        <td>Complete a 30-minute workout.</td>
+                        <td>2026-12-12</td>
+                        <td>Medium</td>
+                        <td>Health</td>
+                        <td>Completed</td>
+                        <td>
+                            <input type="checkbox" id="task-3-completed"
+                                name="task-3-completed" checked>
+                            <label for="task-3-completed">Mark completed</label>
+                        </td>
+                        <td>
+                            <button type="button">Edit</button>
+                            <button type="button">Delete</button>
+                        </td>
+                    </tr>
+
+                    <!-- Task 4 -->
+                    <tr>
+                        <th scope="row">Organize Study Desk</th>
+                        <td>Clean and arrange the study workspace.</td>
+                        <td>2026-12-10</td>
+                        <td>Low</td>
+                        <td>Personal</td>
+                        <td>Pending</td>
+                        <td>
+                            <input type="checkbox" id="task-4-completed"
+                                name="task-4-completed">
+                            <label for="task-4-completed">Mark completed</label>
+                        </td>
+                        <td>
+                            <button type="button">Edit</button>
+                            <button type="button">Delete</button>
+                        </td>
+                    </tr>
+
+                    <!-- Task 5 -->
+                    <tr>
+                        <th scope="row">Prepare Project Documentation</th>
+                        <td>Review and organize project requirements.</td>
+                        <td>2026-12-15</td>
+                        <td>High</td>
+                        <td>Work</td>
+                        <td>In Progress</td>
+                        <td>
+                            <input type="checkbox" id="task-5-completed"
+                                name="task-5-completed">
+                            <label for="task-5-completed">Mark completed</label>
+                        </td>
+                        <td>
+                            <button type="button">Edit</button>
+                            <button type="button">Delete</button>
+                        </td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </section>
+
+
+        <!-- Task Categories -->
+        <section id="categories">
+
+            <h2>Task Categories</h2>
+
+            <p>Organize your activities into different categories.</p>
+
+            <article>
+                <h3>Personal</h3>
+                <p>Daily activities and personal responsibilities.</p>
+            </article>
+
+            <article>
+                <h3>Education</h3>
+                <p>Assignments, studying, and academic activities.</p>
+            </article>
+
+            <article>
+                <h3>Work</h3>
+                <p>Professional tasks and work-related activities.</p>
+            </article>
+
+            <article>
+                <h3>Health</h3>
+                <p>Exercise, fitness, and health-related activities.</p>
+            </article>
+
+            <article>
+                <h3>Other</h3>
+                <p>Activities that do not belong to the categories above.</p>
+            </article>
+
+        </section>
+
+
+        <!-- Search and Filtering -->
+        <section id="search-filter">
+
+            <h2>Search and Filter Tasks</h2>
+
+            <form action="#" method="get">
+
+                <label for="search-task">Search by Task Name:</label>
+                <input type="search" id="search-task" name="search-task">
+
+                <label for="filter-category">Filter by Category:</label>
+                <select id="filter-category" name="category">
+                    <option value="">All Categories</option>
+                    <option value="personal">Personal</option>
+                    <option value="education">Education</option>
+                    <option value="work">Work</option>
+                    <option value="health">Health</option>
+                    <option value="other">Other</option>
+                </select>
+
+                <label for="filter-status">Filter by Status:</label>
+                <select id="filter-status" name="status">
+                    <option value="">All Statuses</option>
+                    <option value="pending">Pending</option>
+                    <option value="in-progress">In Progress</option>
+                    <option value="completed">Completed</option>
+                </select>
+
+                <button type="submit">Search Tasks</button>
+
+            </form>
+
+        </section>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer id="about">
+
+        <h2>About FocusNest</h2>
+
+        <p>FocusNest - Make room for what matters.</p>
+
+        <p>Personal Task Manager</p>
+
+        <p>Developed by Rezan.</p>
+
+        <p>
+            Copyright &copy; 2026 FocusNest. All rights reserved.
+        </p>
+
+        <p>
+            Contact:
+            <a href="mailto:Kazunokaisen@gmail.com">Email Us</a>
+        </p>
+
+    </footer>
 
 </body>
 
