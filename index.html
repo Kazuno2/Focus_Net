@@ -66,6 +66,68 @@
 
     </section>
 
+
+<!-- Task Creation Form -->
+<section id="task-form">
+
+    <h2>Create a New Task</h2>
+
+    <form action="#" method="post">
+
+        <fieldset>
+
+            <legend>Task Information</legend>
+
+            <!-- Task Title -->
+            <label for="task-title">Task Title:</label>
+            <input type="text" id="task-title" name="task-title" required>
+
+            <!-- Task Description -->
+            <label for="description">Description:</label>
+            <textarea id="description" name="description" rows="4"></textarea>
+
+            <!-- Due Date -->
+            <label for="due-date">Due Date:</label>
+            <input type="date" id="due-date" name="due-date" required>
+
+            <!-- Priority -->
+            <label for="priority">Priority:</label>
+            <select id="priority" name="priority">
+                <option value="low">Low</option>
+                <option value="medium">Medium</option>
+                <option value="high">High</option>
+            </select>
+
+            <!-- Category -->
+            <label for="category">Category:</label>
+            <select id="category" name="category">
+                <option value="personal">Personal</option>
+                <option value="education">Education</option>
+                <option value="work">Work</option>
+                <option value="health">Health</option>
+                <option value="other">Other</option>
+            </select>
+
+            <!-- Status -->
+            <label for="status">Status:</label>
+            <select id="status" name="status">
+                <option value="pending">Pending</option>
+                <option value="in-progress">In Progress</option>
+                <option value="completed">Completed</option>
+            </select>
+
+            <!-- Task Reminder -->
+            <input type="checkbox" id="reminder" name="reminder">
+            <label for="reminder">Enable Task Reminder</label>
+
+        </fieldset>
+
+        <button type="submit">Create Task</button>
+
+    </form>
+
+</section>
+
 </main>
 
 </body>
