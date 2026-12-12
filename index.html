@@ -44,46 +44,50 @@
     <!-- Main Content -->
     <main>
 
-        <!-- Dashboard Overview -->
-        <section id="dashboard">
+<!-- Dashboard Overview -->
+<section id="dashboard" class="dashboard-section">
 
-            <h2>Dashboard Overview</h2>
+    <h2>Dashboard Overview</h2>
 
-            <p>Here is a summary of your tasks.</p>
-            <p>These figures represent sample dashboard data.</p>
+    <p>Here is a summary of your tasks.</p>
+    <p>These figures represent sample dashboard data.</p>
 
-            <article>
-                <h3>Total Tasks</h3>
-                <p>15</p>
-            </article>
+    <div class="stats-grid">
 
-            <article>
-                <h3>Completed Tasks</h3>
-                <p>7</p>
-            </article>
+        <article class="stat-card total-card">
+            <h3>Total Tasks</h3>
+            <p>15</p>
+        </article>
 
-            <article>
-                <h3>Pending Tasks</h3>
-                <p>5</p>
-            </article>
+        <article class="stat-card completed-card">
+            <h3>Completed Tasks</h3>
+            <p>7</p>
+        </article>
 
-            <article>
-                <h3>Overdue Tasks</h3>
-                <p>3</p>
-            </article>
+        <article class="stat-card pending-card">
+            <h3>Pending Tasks</h3>
+            <p>5</p>
+        </article>
 
-        </section>
+        <article class="stat-card overdue-card">
+            <h3>Overdue Tasks</h3>
+            <p>3</p>
+        </article>
+
+    </div>
+
+</section>
 
 
         <!-- Task Creation Form -->
-        <section id="task-form">
+      <section id="task-form" class="task-form-section">
 
-            <h2>Create a New Task</h2>
+    <h2>Create a New Task</h2>
 
-            <form action="#" method="post">
+    <form action="#" method="post" class="task-form">
 
                 <!-- Basic Information -->
-                <fieldset>
+                <fieldset class="form-group">
 
                     <legend>Basic Information</legend>
 
@@ -96,7 +100,7 @@
                 </fieldset>
 
                 <!-- Scheduling -->
-                <fieldset>
+                <fieldset class="form-group">
 
                     <legend>Scheduling</legend>
 
@@ -109,7 +113,7 @@
                 </fieldset>
 
                 <!-- Task Classification -->
-                <fieldset>
+                <fieldset class="form-group">
 
                     <legend>Task Classification</legend>
 
@@ -138,7 +142,7 @@
 
                 </fieldset>
 
-                <button type="submit">Create Task</button>
+                <button type="submit" class="primary-button">Create Task</button>
 
             </form>
 

@@ -207,3 +207,177 @@ body {
     }
 
 }
+
+/* ========================================
+   8. DASHBOARD OVERVIEW
+======================================== */
+
+.dashboard-section,
+.task-form-section {
+    background-color: rgba(255, 255, 255, 0.85);
+    padding: var(--spacing-large);
+    margin: var(--spacing-large);
+    border-radius: var(--radius-large);
+    box-shadow: 0 4px 15px rgba(66, 13, 75, 0.06);
+}
+
+.dashboard-section h2,
+.task-form-section h2 {
+    color: var(--color-deep-plum);
+}
+
+/* Dashboard Grid */
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--spacing-medium);
+    margin-top: var(--spacing-large);
+}
+
+/* Shared Statistic Card */
+.stat-card {
+    padding: var(--spacing-medium);
+    border-radius: var(--radius-medium);
+    text-align: center;
+    border: 1px solid transparent;
+}
+
+.stat-card h3 {
+    font-size: 0.9rem;
+    margin-top: 0;
+}
+
+.stat-card p {
+    font-size: 2rem;
+    font-weight: bold;
+    margin: 0;
+}
+
+/* Individual Card Colours */
+.total-card {
+    background-color: #E9E8FA;
+    color: #55569A;
+}
+
+.completed-card {
+    background-color: #E1F4E8;
+    color: #34764B;
+}
+
+.pending-card {
+    background-color: #FFF0D9;
+    color: #94621B;
+}
+
+.overdue-card {
+    background-color: #FBE3E9;
+    color: #A43E5B;
+}
+
+
+/* ========================================
+   9. TASK CREATION FORM
+======================================== */
+
+/* Form Layout */
+.task-form {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: var(--spacing-large);
+}
+
+/* Form Groups */
+.form-group {
+    border: 1px solid #E8DDED;
+    border-radius: var(--radius-medium);
+    padding: var(--spacing-large);
+    min-width: 0;
+}
+
+.form-group legend {
+    color: var(--color-deep-plum);
+    font-weight: bold;
+    padding: 0 var(--spacing-small);
+}
+
+/* Labels */
+.form-group label {
+    display: block;
+    margin-top: var(--spacing-medium);
+    margin-bottom: var(--spacing-small);
+    font-weight: 600;
+    color: var(--color-text);
+}
+
+/* Text Inputs, Date, Textarea and Select */
+.form-group input:not([type="checkbox"]),
+.form-group textarea,
+.form-group select {
+    width: 100%;
+    padding: 0.75rem;
+    border: 1px solid #D8C9DF;
+    border-radius: var(--radius-small);
+    background-color: #FFFCFE;
+    color: var(--color-text);
+    font: inherit;
+}
+
+/* Focus Effect */
+.form-group input:focus,
+.form-group textarea:focus,
+.form-group select:focus {
+    outline: none;
+    border-color: var(--color-primary);
+    box-shadow: 0 0 0 3px rgba(102, 103, 171, 0.15);
+}
+
+/* Reminder Checkbox */
+.form-group input[type="checkbox"] {
+    accent-color: var(--color-primary);
+    margin-top: var(--spacing-medium);
+}
+
+/* Submit Button */
+.primary-button {
+    background-color: var(--color-primary);
+    color: var(--color-white);
+    border: none;
+    border-radius: var(--radius-medium);
+    padding: 0.85rem 1.5rem;
+    font: inherit;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease,
+                transform 0.3s ease;
+}
+
+.primary-button:hover {
+    background-color: var(--color-deep-plum);
+    transform: translateY(-2px);
+}
+
+.primary-button:focus-visible {
+    outline: 3px solid var(--color-purple);
+    outline-offset: 3px;
+}
+
+
+/* ========================================
+   10. DASHBOARD AND FORM RESPONSIVENESS
+======================================== */
+
+@media (min-width: 768px) {
+
+    .stats-grid {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+
+    .task-form {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .task-form .primary-button {
+        grid-column: 1 / -1;
+    }
+
+}
