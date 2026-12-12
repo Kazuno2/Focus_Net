@@ -96,3 +96,114 @@ body {
     }
 
 }
+
+/* ========================================
+   6. HEADER AND NAVIGATION
+======================================== */
+
+/* Main Header */
+.site-header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--spacing-large);
+
+    padding: var(--spacing-large);
+    background-color: var(--color-white);
+}
+
+/* Branding */
+.brand {
+    text-align: center;
+}
+
+.logo {
+    color: var(--color-deep-plum);
+    font-size: 2rem;
+    margin: 0;
+}
+
+.tagline {
+    color: var(--color-muted);
+    margin: 0;
+    font-size: 0.9rem;
+}
+
+/* Navigation */
+.nav-links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+
+    gap: var(--spacing-medium);
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: var(--color-primary);
+    font-weight: 600;
+    font-size: 0.9rem;
+
+    transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: var(--color-purple);
+}
+
+.nav-links a:focus-visible {
+    outline: 2px solid var(--color-primary);
+    outline-offset: 4px;
+    border-radius: 3px;
+}
+
+/* User Profile */
+.user-profile {
+    text-align: center;
+    background-color: var(--color-secondary);
+    padding: var(--spacing-medium);
+    border-radius: var(--radius-medium);
+}
+
+.user-profile h2 {
+    color: var(--color-deep-plum);
+    font-size: 1rem;
+    margin-top: 0;
+    margin-bottom: var(--spacing-small);
+}
+
+.user-profile p {
+    color: var(--color-text);
+    margin: 0;
+    font-size: 0.9rem;
+}
+
+/* ========================================
+   7. RESPONSIVE HEADER
+======================================== */
+
+@media (min-width: 768px) {
+
+    .site-header {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .brand {
+        text-align: left;
+    }
+
+    .nav-links {
+        gap: var(--spacing-medium);
+    }
+
+    .user-profile {
+        text-align: left;
+    }
+
+}
