@@ -1,0 +1,98 @@
+
+/* ========================================
+   1. CSS RESET
+======================================== */
+
+* {
+    box-sizing: border-box;
+}
+
+
+/* ========================================
+   2. ROOT VARIABLES
+======================================== */
+
+:root {
+
+    /* Colours */
+    --color-primary: #6667AB;
+    --color-secondary: #F5D5E0;
+    --color-purple: #7B337E;
+    --color-deep-plum: #420D4B;
+    --color-dark: #210635;
+    --color-background: #FFF9FC;
+    --color-white: #FFFFFF;
+    --color-text: #333044;
+    --color-muted: #777184;
+
+    /* Spacing */
+    --spacing-small: 0.5rem;
+    --spacing-medium: 1rem;
+    --spacing-large: 1.5rem;
+    --spacing-xl: 2rem;
+
+    /* Border Radius */
+    --radius-small: 8px;
+    --radius-medium: 14px;
+    --radius-large: 20px;
+}
+
+
+/* ========================================
+   3. GLOBAL STYLES
+======================================== */
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+
+    /* Animated pastel background */
+    background: linear-gradient(
+        -45deg,
+        #eb92b9,
+        #c0a3ec,
+        #90aae4,
+        #f56597
+    );
+
+    background-size: 400% 400%;
+    animation: dreamyGlow 18s ease infinite;
+
+    color: var(--color-text);
+    margin: 0;
+}
+
+
+/* ========================================
+   4. DREAMY BACKGROUND ANIMATION
+======================================== */
+
+@keyframes dreamyGlow {
+
+    0% {
+        background-position: 0% 50%;
+    }
+
+    50% {
+        background-position: 100% 50%;
+    }
+
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+
+/* ========================================
+   5. ACCESSIBILITY: REDUCED MOTION
+======================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    body {
+        animation: none;
+        background-position: 0% 50%;
+    }
+
+}
