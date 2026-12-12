@@ -381,3 +381,269 @@ body {
     }
 
 }
+
+/* ========================================
+   11. TASK LIST AND TASK CARDS
+======================================== */
+
+.tasks-section {
+    background-color: rgba(255, 255, 255, 0.85);
+    padding: var(--spacing-large);
+    margin: var(--spacing-large);
+    border-radius: var(--radius-large);
+    box-shadow: 0 4px 15px rgba(66, 13, 75, 0.06);
+}
+
+.tasks-section h2 {
+    color: var(--color-deep-plum);
+}
+
+.task-list {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: var(--spacing-large);
+    margin-top: var(--spacing-large);
+}
+
+.task-card {
+    background-color: var(--color-white);
+    border: 1px solid #E8DDED;
+    border-radius: var(--radius-medium);
+    padding: var(--spacing-large);
+    box-shadow: 0 3px 10px rgba(66, 13, 75, 0.05);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.task-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 7px 18px rgba(66, 13, 75, 0.1);
+}
+
+.task-card-header {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: var(--spacing-small);
+}
+
+.task-card-header h3 {
+    color: var(--color-deep-plum);
+    font-size: 1.05rem;
+    margin: 0;
+}
+
+.task-card > p {
+    color: var(--color-muted);
+}
+
+/* Priority and Status Badges */
+.priority-badge,
+.status-badge {
+    display: inline-block;
+    padding: 0.3rem 0.65rem;
+    border-radius: 20px;
+    font-size: 0.75rem;
+    font-weight: bold;
+}
+
+/* Priority Colours */
+.priority-low {
+    background-color: #E1F4E8;
+    color: #60d68a;
+}
+
+.priority-medium {
+    background-color: #FFF0D9;
+    color: #eea724;
+}
+
+.priority-high {
+    background-color: #FBE3E9;
+    color: #700d0d;
+}
+
+/* Status Colours */
+.status-pending {
+    background-color: #FFF0D9;
+    color: #4d4842;
+}
+
+.status-progress {
+    background-color: #E9E8FA;
+    color: #4e5f01;
+}
+
+.status-completed {
+    background-color: #E1F4E8;
+    color: #379156;
+}
+
+/* Task Information */
+.task-details {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--spacing-medium);
+    font-size: 0.85rem;
+    color: var(--color-muted);
+    margin: var(--spacing-medium) 0;
+}
+
+/* Completed Task Appearance */
+.completed-task {
+    background-color: #F8F8F8;
+    opacity: 0.8;
+}
+
+.completed-task h3 {
+    text-decoration: line-through;
+}
+
+/* Task Actions */
+.task-actions {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: var(--spacing-medium);
+    border-top: 1px solid #EEE7F0;
+    padding-top: var(--spacing-medium);
+}
+
+.task-actions label {
+    font-size: 0.85rem;
+    color: var(--color-text);
+}
+
+.task-actions input[type="checkbox"] {
+    accent-color: var(--color-primary);
+}
+
+.task-actions button {
+    border: none;
+    padding: 0.5rem 0.85rem;
+    border-radius: var(--radius-small);
+    font: inherit;
+    font-size: 0.85rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.edit-button {
+    background-color: #E9E8FA;
+    color: #4c4ea0;
+}
+
+.edit-button:hover {
+    background-color: #9995d6;
+}
+
+.delete-button {
+    background-color: #f5c1ce;
+    color: #a51e1e;
+}
+
+.delete-button:hover {
+    background-color: #F5CDD8;
+}
+
+.task-actions button:focus-visible {
+    outline: 2px solid var(--color-primary);
+    outline-offset: 3px;
+}
+
+/* ========================================
+   12. TASK CATEGORIES
+======================================== */
+
+.categories-section {
+    background-color: rgba(255, 255, 255, 0.85);
+    padding: var(--spacing-large);
+    margin: var(--spacing-large);
+    border-radius: var(--radius-large);
+    box-shadow: 0 4px 15px rgba(66, 13, 75, 0.06);
+}
+
+.categories-section h2 {
+    color: var(--color-deep-plum);
+}
+
+/* Category Grid */
+.category-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: var(--spacing-medium);
+    margin-top: var(--spacing-large);
+}
+
+/* Shared Category Card */
+.category-card {
+    padding: var(--spacing-large);
+    border-radius: var(--radius-medium);
+    border-left: 5px solid;
+    transition: transform 0.3s ease;
+}
+
+.category-card:hover {
+    transform: translateY(-3px);
+}
+
+.category-card h3 {
+    margin-top: 0;
+}
+
+.category-card p {
+    margin-bottom: 0;
+    font-size: 0.9rem;
+}
+
+/* Individual Category Colours */
+.personal-category {
+    background-color: #FBEAF2;
+    border-color: #c05d8b;
+}
+
+.education-category {
+    background-color: #9792fa;
+    border-color: #4a4caa;
+}
+
+.work-category {
+    background-color: #e9a9f5;
+    border-color: #762879;
+}
+
+.health-category {
+    background-color: #99eeb8;
+    border-color: #4ea76d;
+}
+
+.other-category {
+    background-color: #FFF0D9;
+    border-color: #D6A44B;
+}
+
+
+/* ========================================
+   13. TASKS AND CATEGORIES RESPONSIVENESS
+======================================== */
+
+@media (min-width: 768px) {
+
+    .task-list {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .category-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+}
+
+@media (min-width: 1024px) {
+
+    .category-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+}

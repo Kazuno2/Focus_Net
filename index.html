@@ -156,160 +156,200 @@
 
             <p>View and manage your personal tasks.</p>
 
-            <table>
+<!-- Task List -->
+<section id="my-tasks" class="tasks-section">
 
-                <caption>List of personal tasks and their details</caption>
+    <h2>My Tasks</h2>
+    <p>View and manage your personal tasks.</p>
 
-                <thead>
-                    <tr>
-                        <th scope="col">Task Title</th>
-                        <th scope="col">Description</th>
-                        <th scope="col">Due Date</th>
-                        <th scope="col">Priority</th>
-                        <th scope="col">Category</th>
-                        <th scope="col">Status</th>
-                        <th scope="col">Completed</th>
-                        <th scope="col">Actions</th>
-                    </tr>
-                </thead>
+    <div class="task-list">
 
-                <tbody>
+        <!-- Task 1 -->
+        <article class="task-card">
+            <div class="task-card-header">
+                <h3>Complete Software Engineering Assignment</h3>
+                <span class="priority-badge priority-high">High Priority</span>
+            </div>
 
-                    <!-- Task 1 -->
-                    <tr>
-                        <th scope="row">Complete Software Engineering Assignment</th>
-                        <td>Finish the HTML practical assignment.</td>
-                        <td>2026-12-12</td>
-                        <td>High</td>
-                        <td>Education</td>
-                        <td>In Progress</td>
-                        <td>
-                            <input type="checkbox" id="task-1-completed"
-                                name="task-1-completed">
-                            <label for="task-1-completed">Mark completed</label>
-                        </td>
-                        <td>
-                            <button type="button">Edit</button>
-                            <button type="button">Delete</button>
-                        </td>
-                    </tr>
+            <p>Finish the HTML practical assignment.</p>
 
-                    <!-- Task 2 -->
-                    <tr>
-                        <th scope="row">Read Lecture Notes</th>
-                        <td>Review the latest university lecture.</td>
-                        <td>2026-12-13</td>
-                        <td>Medium</td>
-                        <td>Education</td>
-                        <td>Pending</td>
-                        <td>
-                            <input type="checkbox" id="task-2-completed"
-                                name="task-2-completed">
-                            <label for="task-2-completed">Mark completed</label>
-                        </td>
-                        <td>
-                            <button type="button">Edit</button>
-                            <button type="button">Delete</button>
-                        </td>
-                    </tr>
+            <div class="task-details">
+                <span>Due: 2026-12-12</span>
+                <span>Education</span>
+                <span class="status-badge status-progress">In Progress</span>
+            </div>
 
-                    <!-- Task 3 -->
-                    <tr>
-                        <th scope="row">Morning Exercise</th>
-                        <td>Complete a 30-minute workout.</td>
-                        <td>2026-12-12</td>
-                        <td>Medium</td>
-                        <td>Health</td>
-                        <td>Completed</td>
-                        <td>
-                            <input type="checkbox" id="task-3-completed"
-                                name="task-3-completed" checked>
-                            <label for="task-3-completed">Mark completed</label>
-                        </td>
-                        <td>
-                            <button type="button">Edit</button>
-                            <button type="button">Delete</button>
-                        </td>
-                    </tr>
+            <div class="task-actions">
+                <label>
+                    <input type="checkbox" id="task-1-completed"
+                        name="task-1-completed">
+                    Mark completed
+                </label>
 
-                    <!-- Task 4 -->
-                    <tr>
-                        <th scope="row">Organize Study Desk</th>
-                        <td>Clean and arrange the study workspace.</td>
-                        <td>2026-12-10</td>
-                        <td>Low</td>
-                        <td>Personal</td>
-                        <td>Pending</td>
-                        <td>
-                            <input type="checkbox" id="task-4-completed"
-                                name="task-4-completed">
-                            <label for="task-4-completed">Mark completed</label>
-                        </td>
-                        <td>
-                            <button type="button">Edit</button>
-                            <button type="button">Delete</button>
-                        </td>
-                    </tr>
+                <div>
+                    <button type="button" class="edit-button">Edit</button>
+                    <button type="button" class="delete-button">Delete</button>
+                </div>
+            </div>
+        </article>
 
-                    <!-- Task 5 -->
-                    <tr>
-                        <th scope="row">Prepare Project Documentation</th>
-                        <td>Review and organize project requirements.</td>
-                        <td>2026-12-15</td>
-                        <td>High</td>
-                        <td>Work</td>
-                        <td>In Progress</td>
-                        <td>
-                            <input type="checkbox" id="task-5-completed"
-                                name="task-5-completed">
-                            <label for="task-5-completed">Mark completed</label>
-                        </td>
-                        <td>
-                            <button type="button">Edit</button>
-                            <button type="button">Delete</button>
-                        </td>
-                    </tr>
+        <!-- Task 2 -->
+        <article class="task-card">
+            <div class="task-card-header">
+                <h3>Read Lecture Notes</h3>
+                <span class="priority-badge priority-medium">Medium Priority</span>
+            </div>
 
-                </tbody>
+            <p>Review the latest university lecture.</p>
 
-            </table>
+            <div class="task-details">
+                <span>Due: 2026-12-13</span>
+                <span>Education</span>
+                <span class="status-badge status-pending">Pending</span>
+            </div>
 
-        </section>
+            <div class="task-actions">
+                <label>
+                    <input type="checkbox" id="task-2-completed"
+                        name="task-2-completed">
+                    Mark completed
+                </label>
 
+                <div>
+                    <button type="button" class="edit-button">Edit</button>
+                    <button type="button" class="delete-button">Delete</button>
+                </div>
+            </div>
+        </article>
 
-        <!-- Task Categories -->
-        <section id="categories">
+        <!-- Task 3 -->
+        <article class="task-card completed-task">
+            <div class="task-card-header">
+                <h3>Morning Exercise</h3>
+                <span class="priority-badge priority-medium">Medium Priority</span>
+            </div>
 
-            <h2>Task Categories</h2>
+            <p>Complete a 30-minute workout.</p>
 
-            <p>Organize your activities into different categories.</p>
+            <div class="task-details">
+                <span>Due: 2026-12-12</span>
+                <span>Health</span>
+                <span class="status-badge status-completed">Completed</span>
+            </div>
 
-            <article>
-                <h3>Personal</h3>
-                <p>Daily activities and personal responsibilities.</p>
-            </article>
+            <div class="task-actions">
+                <label>
+                    <input type="checkbox" id="task-3-completed"
+                        name="task-3-completed" checked>
+                    Mark completed
+                </label>
 
-            <article>
-                <h3>Education</h3>
-                <p>Assignments, studying, and academic activities.</p>
-            </article>
+                <div>
+                    <button type="button" class="edit-button">Edit</button>
+                    <button type="button" class="delete-button">Delete</button>
+                </div>
+            </div>
+        </article>
 
-            <article>
-                <h3>Work</h3>
-                <p>Professional tasks and work-related activities.</p>
-            </article>
+        <!-- Task 4 -->
+        <article class="task-card">
+            <div class="task-card-header">
+                <h3>Organize Study Desk</h3>
+                <span class="priority-badge priority-low">Low Priority</span>
+            </div>
 
-            <article>
-                <h3>Health</h3>
-                <p>Exercise, fitness, and health-related activities.</p>
-            </article>
+            <p>Clean and arrange the study workspace.</p>
 
-            <article>
-                <h3>Other</h3>
-                <p>Activities that do not belong to the categories above.</p>
-            </article>
+            <div class="task-details">
+                <span>Due: 2026-12-10</span>
+                <span>Personal</span>
+                <span class="status-badge status-pending">Pending</span>
+            </div>
 
-        </section>
+            <div class="task-actions">
+                <label>
+                    <input type="checkbox" id="task-4-completed"
+                        name="task-4-completed">
+                    Mark completed
+                </label>
+
+                <div>
+                    <button type="button" class="edit-button">Edit</button>
+                    <button type="button" class="delete-button">Delete</button>
+                </div>
+            </div>
+        </article>
+
+        <!-- Task 5 -->
+        <article class="task-card">
+            <div class="task-card-header">
+                <h3>Prepare Project Documentation</h3>
+                <span class="priority-badge priority-high">High Priority</span>
+            </div>
+
+            <p>Review and organize project requirements.</p>
+
+            <div class="task-details">
+                <span>Due: 2026-12-15</span>
+                <span>Work</span>
+                <span class="status-badge status-progress">In Progress</span>
+            </div>
+
+            <div class="task-actions">
+                <label>
+                    <input type="checkbox" id="task-5-completed"
+                        name="task-5-completed">
+                    Mark completed
+                </label>
+
+                <div>
+                    <button type="button" class="edit-button">Edit</button>
+                    <button type="button" class="delete-button">Delete</button>
+                </div>
+            </div>
+        </article>
+
+    </div>
+
+</section>
+
+<!-- Task Categories -->
+<section id="categories" class="categories-section">
+
+    <h2>Task Categories</h2>
+
+    <p>Organize your activities into different categories.</p>
+
+    <div class="category-grid">
+
+        <article class="category-card personal-category">
+            <h3>Personal</h3>
+            <p>Daily activities and personal responsibilities.</p>
+        </article>
+
+        <article class="category-card education-category">
+            <h3>Education</h3>
+            <p>Assignments, studying, and academic activities.</p>
+        </article>
+
+        <article class="category-card work-category">
+            <h3>Work</h3>
+            <p>Professional tasks and work-related activities.</p>
+        </article>
+
+        <article class="category-card health-category">
+            <h3>Health</h3>
+            <p>Exercise, fitness, and health-related activities.</p>
+        </article>
+
+        <article class="category-card other-category">
+            <h3>Other</h3>
+            <p>Activities that do not belong to the categories above.</p>
+        </article>
+
+    </div>
+
+</section>
 
 
         <!-- Search and Filtering -->
